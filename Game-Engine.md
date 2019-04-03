@@ -17,7 +17,7 @@ Start and listens for incoming connections
 | eh | EventHandler | Eventhandler instance that sets up listeners and broadcasts events.|
 | nm | NetworkManager | NetworkManager handles the transmitting and receiving of packets to and from the clients.|
 
-**Functions**
+**Functions:**
 
 | Name          | Type          | Description |
 | ------------- |:-------------:| -------------------------------------------:|
