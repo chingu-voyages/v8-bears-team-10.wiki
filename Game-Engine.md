@@ -18,6 +18,7 @@ Start and listens for incoming connections
 | nm | NetworkManager | NetworkManager handles the transmitting and receiving of packets to and from the clients.|
 
 **Functions**
+
 | Name          | Type          | Description |
 | ------------- |:-------------:| -------------------------------------------:|
 | start() | void | Starts the server listening on it's port.
