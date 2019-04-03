@@ -10,6 +10,7 @@ Start and listens for incoming connections
 | port | Number | The port the server listens for connections on.|
 
 **Variables:**
+
 | Name          | Type          | Description |
 | ------------- |:-------------:| -------------------------------------------:|
 | server | Socket.IO | IO socket|
