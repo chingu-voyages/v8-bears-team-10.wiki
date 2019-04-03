@@ -1,6 +1,6 @@
 ### Server.Js
 
-Start and listens for incoming connections
+The server listens for new connections and will register the connection with the NetworkManager and broadcast the event to the rest of the game engine.
 
 **Parameters:**
 
